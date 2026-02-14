@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba Pago</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:100px;">
+
+  <h1>Prueba de Pago</h1>
+
+  <button onclick="pagar()" 
+          style="padding:15px 30px; font-size:18px; cursor:pointer;">
+    Pagar $1500
+  </button>
+
+  <script>
+    function pagar() {
+      window.location.href = "http://localhost:3000/crear-preferencia";
+    }
+  </script>
+
+</body>
+</html>
